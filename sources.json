@@ -1,0 +1,24 @@
+{
+  "public_feeds": {
+    "remotive": true,
+    "arbeitnow": true,
+    "remoteok": true,
+    "himalayas": true
+  },
+  "greenhouse_boards": [
+    "groww",
+    "druva",
+    "pubmatic"
+  ],
+  "lever_boards": [
+    "meesho",
+    "cred",
+    "paytm"
+  ],
+  "ashby_boards": [
+    "linear",
+    "vercel",
+    "supabase"
+  ],
+  "adzuna_country": "in"
+}
